@@ -1,0 +1,52 @@
+{
+ "slug": "clips-pt-033",
+ "title": "Coringa manda o chat escolher 1 ou 2 no GTA 6 #GTA6",
+ "description": "Coringa joga a pergunta pro chat no meio da navegação pela cidade e a resposta vem em enxurrada de 1 e 2. Teve até gente declarando que jamais vai torcer pra um dos lados.\n\n🎥 Clipe da live de LOUD Coringa: https://youtu.be/TOzpXB2Jomk?t=6961\nAssista ao vivo: https://www.youtube.com/channel/UCnYjd7cPNluC7Hi9AZrBNMw\n\nTodo o crédito do gameplay e dos comentários é do criador original. Grand Theft Auto VI © Rockstar Games.\n#GTA6 #GTAVI #shorts",
+ "tags": [
+  "GTA 6",
+  "GTA VI",
+  "GTA 6 em português",
+  "LOUD Coringa",
+  "Coringa",
+  "live GTA 6",
+  "chat da live",
+  "cortes",
+  "gameplay GTA 6",
+  "Rockstar",
+  "Leonida"
+ ],
+ "hook": "Opção 1 ou 2? O chat se dividiu",
+ "source": {
+  "video_id": "TOzpXB2Jomk",
+  "channel": "LOUD Coringa",
+  "channel_url": "https://www.youtube.com/channel/UCnYjd7cPNluC7Hi9AZrBNMw",
+  "handle": "@LOUDCoringa",
+  "title": "GTA VI: DIA 4 ZERANDO HOJE ????? 🔴 CORINGA AO VIVO",
+  "start": 6961,
+  "end": 6999
+ },
+ "peak": {
+  "at": 6975,
+  "count": 32,
+  "score": 4.96,
+  "sample": [
+   "1",
+   "1",
+   "2",
+   "2",
+   "Jamais vou torcer pra esse lixo ai",
+   "1",
+   "2",
+   "2"
+  ],
+  "reaction_ratio": 0.79,
+  "copypasta": 0.02,
+  "rank": 5.06,
+  "trend": null
+ },
+ "trend": null,
+ "lang": "pt",
+ "campaign": null,
+ "allowed": true,
+ "work": "clips/work/TOzpXB2Jomk-6975"
+}

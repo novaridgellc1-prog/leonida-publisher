@@ -1,0 +1,50 @@
+{
+ "slug": "clips-065",
+ "title": "SoulAman GTA 6: clears the house while chat says escape #GTA6",
+ "description": "The front of the house is clear, but a tough enemy is left and stamina is low. Chat is split between running for the jungle and pressing on, and SoulAman chooses to creep forward.\n\n🎥 Clipped from SoulAman's stream: https://youtu.be/8mheaT9EWC0?t=22501\nWatch them live: https://www.youtube.com/channel/UC8WflNvMem7FJKbeFuw5jFQ\n\nAll credit for the gameplay and commentary goes to the original creator. Grand Theft Auto VI © Rockstar Games.\n#GTA6 #GTAVI #shorts",
+ "tags": [
+  "GTA 6",
+  "GTA VI",
+  "Grand Theft Auto 6",
+  "SoulAman",
+  "GTA 6 gameplay",
+  "GTA 6 live",
+  "Vice City",
+  "GTA 6 shootout",
+  "livestream clip",
+  "gaming highlights"
+ ],
+ "hook": "Chat yells escape, he proceeds cautiously",
+ "source": {
+  "video_id": "8mheaT9EWC0",
+  "channel": "SoulAman",
+  "channel_url": "https://www.youtube.com/channel/UC8WflNvMem7FJKbeFuw5jFQ",
+  "handle": "@SoulAman",
+  "title": "🔴GTA 6 Live Gameplay DAY 3🔥 Exploring Vice City || Marathon Day 12",
+  "start": 22501,
+  "end": 22539
+ },
+ "peak": {
+  "at": 22515,
+  "count": 6,
+  "score": 6.0,
+  "sample": [
+   "escape",
+   "2",
+   "2",
+   "2",
+   "2",
+   "1",
+   "junle mai jao bachh jaoge"
+  ],
+  "reaction_ratio": 0.71,
+  "copypasta": 0.14,
+  "rank": 4.95,
+  "trend": null
+ },
+ "trend": null,
+ "lang": "en",
+ "campaign": null,
+ "allowed": true,
+ "work": "clips/work/8mheaT9EWC0-22515"
+}

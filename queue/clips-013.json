@@ -1,0 +1,51 @@
+{
+ "slug": "clips-013",
+ "title": "Michael Does Life GTA 6: can't stop saying 'great job, guys' #GTA6",
+ "description": "Michael goes from a stunned 'wow' to a confused 'what the f' in a few seconds. Chat answers with laughs and GOTY calls, and it's hard to tell whether the praise is sincere or sarcastic.\n\n🎥 Clipped from Michael Does Life's stream: https://youtu.be/53KB30O-rkE?t=18111\nWatch them live: https://www.youtube.com/channel/UCCd_KlODByy75Emnuz4Nb1Q\n\nAll credit for the gameplay and commentary goes to the original creator. Grand Theft Auto VI © Rockstar Games.\n#GTA6 #GTAVI #shorts",
+ "tags": [
+  "GTA 6",
+  "GTA VI",
+  "Grand Theft Auto 6",
+  "Michael Does Life",
+  "GTA 6 gameplay",
+  "GTA 6 early access",
+  "streamer reaction",
+  "live reaction",
+  "chat reaction",
+  "Rockstar Games"
+ ],
+ "hook": "Michael can't stop saying 'great job'",
+ "source": {
+  "video_id": "53KB30O-rkE",
+  "channel": "Michael Does Life",
+  "channel_url": "https://www.youtube.com/channel/UCCd_KlODByy75Emnuz4Nb1Q",
+  "handle": "@MichaelDoesLife",
+  "title": "🔴LIVE: GTA 6 EARLY ACESS GAMEPLAY (HOLY S***!)",
+  "start": 18111,
+  "end": 18149
+ },
+ "peak": {
+  "at": 18125,
+  "count": 18,
+  "score": 6.04,
+  "sample": [
+   "hahahahaha",
+   "GOTY",
+   "lol",
+   "Nhahahahhahaa",
+   "tf",
+   "GOTY",
+   "lol 5 minutes later ",
+   "LOL"
+  ],
+  "reaction_ratio": 0.58,
+  "copypasta": 0.04,
+  "rank": 4.81,
+  "trend": null
+ },
+ "trend": null,
+ "lang": "en",
+ "campaign": null,
+ "allowed": true,
+ "work": "clips/work/53KB30O-rkE-18125"
+}
