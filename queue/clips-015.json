@@ -1,0 +1,51 @@
+{
+ "slug": "clips-015",
+ "title": "Michael Does Life GTA 6: airport heist move nobody expected #GTA6",
+ "description": "He plainly didn't expect it to work, and chat went from disbelief to calling the game GOTY in seconds. It's the kind of improvised heist chaos that makes early-access streams worth watching.\n\n🎥 Clipped from Michael Does Life's stream: https://youtu.be/53KB30O-rkE?t=7171\nWatch them live: https://www.youtube.com/channel/UCCd_KlODByy75Emnuz4Nb1Q\n\nAll credit for the gameplay and commentary goes to the original creator. Grand Theft Auto VI © Rockstar Games.\n#GTA6 #GTAVI #shorts",
+ "tags": [
+  "GTA 6",
+  "GTA VI",
+  "Grand Theft Auto 6",
+  "Michael Does Life",
+  "GTA 6 gameplay",
+  "GTA 6 early access",
+  "airport heist",
+  "livestream clip",
+  "chat reaction",
+  "Rockstar"
+ ],
+ "hook": "Did that airport heist move just work?",
+ "source": {
+  "video_id": "53KB30O-rkE",
+  "channel": "Michael Does Life",
+  "channel_url": "https://www.youtube.com/channel/UCCd_KlODByy75Emnuz4Nb1Q",
+  "handle": "@MichaelDoesLife",
+  "title": "🔴LIVE: GTA 6 EARLY ACESS GAMEPLAY (HOLY S***!)",
+  "start": 7171,
+  "end": 7209
+ },
+ "peak": {
+  "at": 7185,
+  "count": 24,
+  "score": 5.3,
+  "sample": [
+   "NO WAY",
+   "THERES NO WAY",
+   "W",
+   "HAHAHAHA",
+   "lol",
+   "what a G",
+   "GOTY",
+   "This is gonna work :hundred_points:"
+  ],
+  "reaction_ratio": 0.65,
+  "copypasta": 0.03,
+  "rank": 4.63,
+  "trend": null
+ },
+ "trend": null,
+ "lang": "en",
+ "campaign": null,
+ "allowed": true,
+ "work": "clips/work/53KB30O-rkE-7185"
+}

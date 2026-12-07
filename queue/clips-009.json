@@ -1,0 +1,51 @@
+{
+ "slug": "clips-009",
+ "title": "Michael Does Life GTA 6: finds live music in a nightclub and chat melts down #GTA6",
+ "description": "Chat split instantly, with \"it's over\" and \"0/10\" on one side and a streamer calling it unreal on the other. A controllable nightclub with live music is the detail everyone is arguing about.\n\n🎥 Clipped from Michael Does Life's stream: https://youtu.be/53KB30O-rkE?t=11586\nWatch them live: https://www.youtube.com/channel/UCCd_KlODByy75Emnuz4Nb1Q\n\nAll credit for the gameplay and commentary goes to the original creator. Grand Theft Auto VI © Rockstar Games.\n#GTA6 #GTAVI #shorts",
+ "tags": [
+  "GTA 6",
+  "GTA VI",
+  "Grand Theft Auto 6",
+  "Michael Does Life",
+  "GTA 6 gameplay",
+  "GTA 6 early access",
+  "GTA 6 nightclub",
+  "livestream clip",
+  "chat reaction",
+  "Rockstar Games"
+ ],
+ "hook": "Live music in a GTA 6 nightclub",
+ "source": {
+  "video_id": "53KB30O-rkE",
+  "channel": "Michael Does Life",
+  "channel_url": "https://www.youtube.com/channel/UCCd_KlODByy75Emnuz4Nb1Q",
+  "handle": "@MichaelDoesLife",
+  "title": "🔴LIVE: GTA 6 EARLY ACESS GAMEPLAY (HOLY S***!)",
+  "start": 11586,
+  "end": 11624
+ },
+ "peak": {
+  "at": 11600,
+  "count": 18,
+  "score": 6.44,
+  "sample": [
+   "oh its over",
+   "NOOO",
+   "OVER.",
+   "NO FUCKING way",
+   "OH NOOOOOO",
+   "Fuck... I was wrong",
+   "wtf",
+   "0/10"
+  ],
+  "reaction_ratio": 0.45,
+  "copypasta": 0.03,
+  "rank": 4.37,
+  "trend": null
+ },
+ "trend": null,
+ "lang": "en",
+ "campaign": null,
+ "allowed": true,
+ "work": "clips/work/53KB30O-rkE-11600"
+}
