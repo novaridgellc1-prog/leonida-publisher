@@ -1,0 +1,51 @@
+{
+ "slug": "clips-pt-073",
+ "title": "Chat do Gameplayrj percebe que a live está sem som #GTA6",
+ "description": "Ele estava no meio de um papo sobre a Kik quando o chat inteiro começou a avisar que o jogo estava mudo. A reação dele ao perceber é o melhor da cena.\n\n🎥 Clipe da live de Gameplayrj: https://youtu.be/l5yhTbb1who?t=6481\nAssista ao vivo: https://www.youtube.com/channel/UCJAbkIY17zAmCTNQHH0bQoQ\n\nTodo o crédito do gameplay e dos comentários é do criador original. Grand Theft Auto VI © Rockstar Games.\n#GTA6 #GTAVI #shorts",
+ "tags": [
+  "GTA 6",
+  "GTA VI",
+  "GTA 6 em português",
+  "Gameplayrj",
+  "live GTA 6",
+  "sem som",
+  "chat da live",
+  "momentos da live",
+  "Kik",
+  "clipe"
+ ],
+ "hook": "O chat percebeu antes dele: sem som",
+ "source": {
+  "video_id": "l5yhTbb1who",
+  "channel": "Gameplayrj",
+  "channel_url": "https://www.youtube.com/channel/UCJAbkIY17zAmCTNQHH0bQoQ",
+  "handle": "@Gameplayrj",
+  "title": "GTA 6 VAMOS ZERAR HOJE? by Logitech G",
+  "start": 6481,
+  "end": 6519
+ },
+ "peak": {
+  "at": 6495,
+  "count": 14,
+  "score": 4.43,
+  "sample": [
+   "jogo esta em som",
+   "ta sem som dava",
+   "-5",
+   "jogo ta mudo ",
+   "sem som",
+   "@caiovinicius3545 vou nem te falar quem convidou ",
+   "Tá perdendo tempo fazendo isso. Você acabou esquecendo de apertar a tv da primeira torre! ",
+   "sem som"
+  ],
+  "reaction_ratio": 0.21,
+  "copypasta": 0.09,
+  "rank": 2.78,
+  "trend": "easter eggs and hidden mechanics"
+ },
+ "trend": "easter eggs and hidden mechanics",
+ "lang": "pt",
+ "campaign": null,
+ "allowed": true,
+ "work": "clips/work/l5yhTbb1who-6495"
+}

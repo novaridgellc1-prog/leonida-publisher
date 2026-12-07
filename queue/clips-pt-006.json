@@ -1,0 +1,51 @@
+{
+ "slug": "clips-pt-006",
+ "title": "Onext encerra a live da semana de lançamento e o chat se despede chorando #GTA6",
+ "description": "Depois de horas de gameplay, o Onext avisa que vai descansar e volta amanhã, e o chat responde com uma chuva de emote chorando. Dá pra sentir que ninguém queria largar a live.\n\n🎥 Clipe da live de Onext: https://youtu.be/aGZ8WGFuqFg?t=29061\nAssista ao vivo: https://www.youtube.com/channel/UCXeOlm1KGLVCixdnmnZPy5w\n\nTodo o crédito do gameplay e dos comentários é do criador original. Grand Theft Auto VI © Rockstar Games.\n#GTA6 #GTAVI #shorts",
+ "tags": [
+  "GTA 6",
+  "GTA VI",
+  "GTA 6 em português",
+  "Onext",
+  "live GTA 6",
+  "gameplay GTA 6",
+  "chat reage",
+  "momentos da live",
+  "GTA 6 ao vivo",
+  "clipes GTA 6"
+ ],
+ "hook": "A live acabou e o chat chorou",
+ "source": {
+  "video_id": "aGZ8WGFuqFg",
+  "channel": "Onext",
+  "channel_url": "https://www.youtube.com/channel/UCXeOlm1KGLVCixdnmnZPy5w",
+  "handle": "@ONEXXT",
+  "title": "🔴 LIVE GTA 6 ! JOGANDO GTA VI PELA PRIMEIRA VEZ  , O INICIO DA GAMEPLAY - 🔥 GTA 6 AO VIVO 🔥",
+  "start": 29061,
+  "end": 29099
+ },
+ "peak": {
+  "at": 29075,
+  "count": 59,
+  "score": 9.36,
+  "sample": [
+   "00",
+   "0",
+   ":eyes-purple-crying::eyes-purple-crying::eyes-purple-crying::eyes-purple-crying:",
+   "00",
+   "00",
+   ":face-blue-wide-eyes::face-blue-wide-eyes:",
+   "00",
+   "00"
+  ],
+  "reaction_ratio": 0.94,
+  "copypasta": 0.01,
+  "rank": 11.03,
+  "trend": null
+ },
+ "trend": null,
+ "lang": "pt",
+ "campaign": null,
+ "allowed": true,
+ "work": "clips/work/aGZ8WGFuqFg-29075"
+}
