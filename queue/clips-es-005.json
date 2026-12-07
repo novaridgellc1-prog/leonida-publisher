@@ -1,0 +1,51 @@
+{
+ "slug": "clips-es-005",
+ "title": "RDjavi GTA 6: olvidó bajar la bandera y el chat no perdonó #GTA6",
+ "description": "Un solo detalle se le pasó y todo el chat lo notó al mismo tiempo. Lo mejor es cómo lo admite sin pelear: tienen razón y listo.\n\n🎥 Clip del directo de RDjavi: https://youtu.be/LoOAd-0Ljec?t=2701\nMíralo en vivo: https://www.youtube.com/channel/UCzjF2EUojZ1hVd_JVKhbCJA\n\nTodo el crédito del gameplay y los comentarios es del creador original. Grand Theft Auto VI © Rockstar Games.\n#GTA6 #GTAVI #shorts",
+ "tags": [
+  "GTA 6",
+  "GTA VI",
+  "GTA 6 en español",
+  "RDjavi",
+  "RDjavi GTA 6",
+  "chat de Twitch",
+  "momentos del stream",
+  "clips GTA 6",
+  "Grand Theft Auto VI",
+  "directo GTA 6"
+ ],
+ "hook": "El chat entero gritó: ¡la bandera!",
+ "source": {
+  "video_id": "LoOAd-0Ljec",
+  "channel": "RDjavi",
+  "channel_url": "https://www.youtube.com/channel/UCzjF2EUojZ1hVd_JVKhbCJA",
+  "handle": "@RDjavi",
+  "title": "🔴 RDJAVI JUGANDO GTA 6 DESDE LA UBICACION DE GTA VI 🔥🌎",
+  "start": 2701,
+  "end": 2739
+ },
+ "peak": {
+  "at": 2715,
+  "count": 19,
+  "score": 3.03,
+  "sample": [
+   "LQ BANDERAAAAAAAAA!!!!!!",
+   "Bandera bandera ",
+   "La bandera ",
+   "la bandera",
+   "La bandera ",
+   "La banderaaaaaaaaaaaaa",
+   "la bandera",
+   "bandera"
+  ],
+  "reaction_ratio": 0.22,
+  "copypasta": 0.5,
+  "rank": 0.71,
+  "trend": null
+ },
+ "trend": null,
+ "lang": "es",
+ "campaign": null,
+ "allowed": true,
+ "work": "clips/work/LoOAd-0Ljec-2715"
+}

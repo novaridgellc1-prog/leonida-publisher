@@ -1,0 +1,52 @@
+{
+ "slug": "clips-pt-071",
+ "title": "Gameplayrj GTA 6: aperta o botão e nada acontece, e o chat se divide #GTA6",
+ "description": "Ele jura que a energia está ligada e que esse é o primeiro botão da ordem, mas a TV não mostra mensagem nenhuma. O chat não concordou: uns mandaram achar a alavanca de energia, outros falaram da sequência dos locais, e teve quem reclamasse que ninguém explica o que está errado.\n\n🎥 Clipe da live de Gameplayrj: https://youtu.be/l5yhTbb1who?t=1876\nAssista ao vivo: https://www.youtube.com/channel/UCJAbkIY17zAmCTNQHH0bQoQ\n\nTodo o crédito do gameplay e dos comentários é do criador original. Grand Theft Auto VI © Rockstar Games.\n#GTA6 #GTAVI #shorts",
+ "tags": [
+  "GTA 6",
+  "GTA VI",
+  "GTA 6 em português",
+  "Gameplayrj",
+  "gameplay",
+  "live",
+  "corte",
+  "chat",
+  "puzzle",
+  "Rockstar",
+  "lançamento"
+ ],
+ "hook": "Apertou o botão e nada acontece",
+ "source": {
+  "video_id": "l5yhTbb1who",
+  "channel": "Gameplayrj",
+  "channel_url": "https://www.youtube.com/channel/UCJAbkIY17zAmCTNQHH0bQoQ",
+  "handle": "@Gameplayrj",
+  "title": "GTA 6 VAMOS ZERAR HOJE? by Logitech G",
+  "start": 1876,
+  "end": 1914
+ },
+ "peak": {
+  "at": 1890,
+  "count": 10,
+  "score": 3.22,
+  "sample": [
+   "então faz oq tu achar melhor aí men",
+   "Mira no npc ",
+   "Bom dia galera",
+   "akkakakaka",
+   "calma vocês, vocês falam que tá errado mas não explicam",
+   "o cara fica bravo kkkkkkkkkkk pq nao le o chat",
+   "a sequencia dos locais",
+   "alavanca de energia"
+  ],
+  "reaction_ratio": 0.15,
+  "copypasta": 0.05,
+  "rank": 1.22,
+  "trend": null
+ },
+ "trend": null,
+ "lang": "pt",
+ "campaign": null,
+ "allowed": true,
+ "work": "clips/work/l5yhTbb1who-1890"
+}

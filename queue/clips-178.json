@@ -1,0 +1,52 @@
+{
+ "slug": "clips-178",
+ "title": "Stable Ronaldo asks chat what to eat mid-GTA 6 marathon #GTA6",
+ "description": "Day 3 of the marathon and the stream stops for a food vote. Chat splits between Chipotle, canes and a salad, and the streamer is not buying the salad.\n\n🎥 Clipped from Stable Ronaldo Live's stream: https://youtu.be/Cs82sjGCzuo?t=11891\nWatch them live: https://www.youtube.com/channel/UCLldJScHWCtsFlfanYXS8nQ\n\nAll credit for the gameplay and commentary goes to the original creator. Grand Theft Auto VI © Rockstar Games.\n#GTA6 #GTAVI #shorts",
+ "tags": [
+  "GTA 6",
+  "GTA VI",
+  "Grand Theft Auto 6",
+  "Stable Ronaldo Live",
+  "Stable Ronaldo",
+  "StableRonaldo",
+  "GTA 6 livestream",
+  "GTA 6 marathon",
+  "Twitch chat",
+  "stream highlights",
+  "funny moments"
+ ],
+ "hook": "Chat wants him to eat a salad?",
+ "source": {
+  "video_id": "Cs82sjGCzuo",
+  "channel": "Stable Ronaldo Live",
+  "channel_url": "https://www.youtube.com/channel/UCLldJScHWCtsFlfanYXS8nQ",
+  "handle": "@StableRonaldoLive",
+  "title": "🚨 GTA 6 MARATHON 🚨 DAY 3 🚨",
+  "start": 11891,
+  "end": 11929
+ },
+ "peak": {
+  "at": 11905,
+  "count": 9,
+  "score": 3.22,
+  "sample": [
+   "QDOBA",
+   "Chipotle ",
+   "order me a burger trusty trust",
+   "a salad",
+   "canes",
+   "Salad",
+   "Isnt there like 1000 wings at the door",
+   "eddies"
+  ],
+  "reaction_ratio": 0.23,
+  "copypasta": 0.08,
+  "rank": 1.42,
+  "trend": null
+ },
+ "trend": null,
+ "lang": "en",
+ "campaign": null,
+ "allowed": true,
+ "work": "clips/work/Cs82sjGCzuo-11905"
+}

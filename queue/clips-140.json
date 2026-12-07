@@ -1,0 +1,50 @@
+{
+ "slug": "clips-140",
+ "title": "ohnepixel's GTA 6 clip farming ends on the death screen #GTA6",
+ "description": "Chat was split between \"just do it\" and \"just leave\", and the death screen settled it. The F spam and the \"clip farming goes too far\" line make it a good one.\n\n🎥 Clipped from ohnepixel's stream: https://youtu.be/9ZfAuSnayd4?t=19606\nWatch them live: https://www.youtube.com/channel/UC3ti8PjJczdDKHSwk7TESkw\n\nAll credit for the gameplay and commentary goes to the original creator. Grand Theft Auto VI © Rockstar Games.\n#GTA6 #GTAVI #shorts",
+ "tags": [
+  "GTA 6",
+  "GTA VI",
+  "Grand Theft Auto 6",
+  "ohnepixel",
+  "GTA 6 gameplay",
+  "GTA 6 funny moments",
+  "Grand Theft Auto VI",
+  "livestream clips",
+  "stream highlights"
+ ],
+ "hook": "Chat said just leave. He didn't.",
+ "source": {
+  "video_id": "9ZfAuSnayd4",
+  "channel": "ohnepixel",
+  "channel_url": "https://www.youtube.com/channel/UC3ti8PjJczdDKHSwk7TESkw",
+  "handle": "@ohnepixel",
+  "title": "🔴 GTA 6 FULL PLAYTHROUGH | DAY 5🔴",
+  "start": 19606,
+  "end": 19644
+ },
+ "peak": {
+  "at": 19620,
+  "count": 11,
+  "score": 3.22,
+  "sample": [
+   "F",
+   "9",
+   "just leave",
+   "Just do it",
+   "it's monster",
+   "when clip farming goes too far",
+   "u cant leave that place its impossible",
+   "why can't he save"
+  ],
+  "reaction_ratio": 0.19,
+  "copypasta": 0.06,
+  "rank": 1.33,
+  "trend": null
+ },
+ "trend": null,
+ "lang": "en",
+ "campaign": null,
+ "allowed": true,
+ "work": "clips/work/9ZfAuSnayd4-19620"
+}
