@@ -1,0 +1,5 @@
+upload/.yt-token*.json
+upload/client_secret*.json
+upload/meta/
+out/
+__pycache__/
