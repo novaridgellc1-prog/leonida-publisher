@@ -1,0 +1,50 @@
+{
+ "slug": "clips-010",
+ "title": "TGG searches every room for Jason in GTA 6 and chat loses it #GTA6",
+ "description": "TGG checks door after door looking for Jason, and chat is typing 'wtf' and 'oookayyy' by the time he finds him. The unlocked doors are what set it up.\n\n🎥 Clipped from TGG's stream: https://youtu.be/45FqURpMNCs?t=2761\nWatch them live: https://www.youtube.com/channel/UC72PuhDwKtZ5MikpGNhPAtA\n\nAll credit for the gameplay and commentary goes to the original creator. Grand Theft Auto VI © Rockstar Games.\n#GTA6 #GTAVI #shorts",
+ "tags": [
+  "GTA 6",
+  "GTA VI",
+  "Grand Theft Auto 6",
+  "TGG",
+  "Grand Theft Auto VI",
+  "GTA 6 gameplay",
+  "GTA 6 first time",
+  "Jason",
+  "livestream clips"
+ ],
+ "hook": "Why is every door unlocked here?",
+ "source": {
+  "video_id": "45FqURpMNCs",
+  "channel": "TGG",
+  "channel_url": "https://www.youtube.com/channel/UC72PuhDwKtZ5MikpGNhPAtA",
+  "handle": "@TGG_",
+  "title": "GTA 6 - CHAPTER 2! Playing GTA 6 for the First Time",
+  "start": 2761,
+  "end": 2799
+ },
+ "peak": {
+  "at": 2775,
+  "count": 12,
+  "score": 4.03,
+  "sample": [
+   "Wtf ",
+   "oookayyy",
+   "Bro, you definitely need to turn the music on. I feel like so much is getting sacrificed.",
+   ":rolling_on_the_floor_laughing::rolling_on_the_floor_laughing::rolling_on_the_floor_laughing:",
+   "Yessss",
+   "Wowza!",
+   "Wooooooooo",
+   "holy shitttt"
+  ],
+  "reaction_ratio": 0.26,
+  "copypasta": 0.04,
+  "rank": 1.97,
+  "trend": null
+ },
+ "trend": null,
+ "lang": "en",
+ "campaign": null,
+ "allowed": true,
+ "work": "clips/work/45FqURpMNCs-2775"
+}

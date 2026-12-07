@@ -1,0 +1,47 @@
+{
+ "slug": "clips-008",
+ "title": "Mark Goldbridge GTA 6: chat can't stop yelling about the pink arrow #GTA6",
+ "description": "Mid-mission on the boat, chat floods in with driving tips, drift reminders and a few jabs at the HUD marker. It turns into a full group backseat session.\n\n🎥 Clipped from Mark Goldbridge's stream: https://youtu.be/NgL1uwvkXMk?t=1601\nWatch them live: https://www.youtube.com/channel/UCk8gtaDiah97_aG45g2b7uQ\n\nAll credit for the gameplay and commentary goes to the original creator. Grand Theft Auto VI © Rockstar Games.\n#GTA6 #GTAVI #shorts",
+ "tags": [
+  "GTA 6",
+  "GTA VI",
+  "Grand Theft Auto 6",
+  "Mark Goldbridge",
+  "Goldbridge Plays GTA 6",
+  "GTA 6 gameplay",
+  "GTA 6 boat mission",
+  "livestream highlights",
+  "chat reacts",
+  "funny moments"
+ ],
+ "hook": "Chat can see the pink arrow",
+ "source": {
+  "video_id": "NgL1uwvkXMk",
+  "channel": "Mark Goldbridge",
+  "channel_url": "https://www.youtube.com/channel/UCk8gtaDiah97_aG45g2b7uQ",
+  "handle": "@markgoldbridge",
+  "title": "Goldbridge Plays GTA 6",
+  "start": 1601,
+  "end": 1639
+ },
+ "peak": {
+  "at": 1615,
+  "count": 10,
+  "score": 3.22,
+  "sample": [
+   "THE BIG FUCKING PINK ARROW",
+   "Press l3 r3",
+   "Hold X to drift ",
+   "Better tracking than Dalot",
+   "Lmao",
+   "To all the people saying the game is bad you are clearly just broke and can’t afford it ",
+   "drive too the arrow mate",
+   "hahah"
+  ],
+  "reaction_ratio": 0.25,
+  "copypasta": 0.06,
+  "rank": 1.51
+ },
+ "allowed": true,
+ "work": "clips/work/NgL1uwvkXMk-1615"
+}

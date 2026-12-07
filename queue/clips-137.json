@@ -1,0 +1,51 @@
+{
+ "slug": "clips-137",
+ "title": "BobbysBored's chat splits over Grand Theft Auto VI brightness #GTA6",
+ "description": "The HDR calibration menu opens and chat can't agree. Half say the whole stream looks dim, while BobbysBored's own OBS preview shows it as too bright. Maybe the real problem is everyone's screen settings.\n\n🎥 Clipped from BobbysBored's stream: https://youtu.be/WwPYtZwsZHU?t=19201\nWatch them live: https://www.youtube.com/channel/UClw-Yyo4uo6hf6-lwy8U4Lg\n\nAll credit for the gameplay and commentary goes to the original creator. Grand Theft Auto VI © Rockstar Games.\n#GTA6 #GTAVI #shorts",
+ "tags": [
+  "GTA 6",
+  "GTA VI",
+  "Grand Theft Auto 6",
+  "BobbysBored",
+  "Grand Theft Auto VI",
+  "HDR calibration",
+  "GTA 6 livestream",
+  "GTA 6 graphics",
+  "livestream clips",
+  "gaming"
+ ],
+ "hook": "Is GTA 6 actually too dim?",
+ "source": {
+  "video_id": "WwPYtZwsZHU",
+  "channel": "BobbysBored",
+  "channel_url": "https://www.youtube.com/channel/UClw-Yyo4uo6hf6-lwy8U4Lg",
+  "handle": "@BobbysBored",
+  "title": "The GTA 6 New Zealand Livestream",
+  "start": 19201,
+  "end": 19239
+ },
+ "peak": {
+  "at": 19215,
+  "count": 13,
+  "score": 4.43,
+  "sample": [
+   "the whole stream is kinda dim",
+   "Omg",
+   "tis fine",
+   "check it in game",
+   "they need to turn their bloody screen up lol",
+   "xbox calm down major",
+   "Lower it",
+   "its only 3rd person whilst driving"
+  ],
+  "reaction_ratio": 0.16,
+  "copypasta": 0.06,
+  "rank": 1.71,
+  "trend": null
+ },
+ "trend": null,
+ "lang": "en",
+ "campaign": null,
+ "allowed": true,
+ "work": "clips/work/WwPYtZwsZHU-19215"
+}

@@ -1,0 +1,51 @@
+{
+ "slug": "clips-041",
+ "title": "Fresh Spawns GTA 6: chat can't stop quoting this bizarre in-game scene #GTA6",
+ "description": "Fresh Spawns lets a strange stretch of in-game dialogue run, with talk of taking five and a house around the side, and chat lands on 'assume the position' within seconds. Lucia stays on screen punching air while everyone tries to work out what they're listening to.\n\n🎥 Clipped from Fresh Spawns's stream: https://youtu.be/W8kQBDyRd9k?t=10591\nWatch them live: https://www.youtube.com/channel/UCwVJr6R-2Hbezs5Ur4zmcLw\n\nAll credit for the gameplay and commentary goes to the original creator. Grand Theft Auto VI © Rockstar Games.\n#GTA6 #GTAVI #shorts",
+ "tags": [
+  "GTA 6",
+  "GTA VI",
+  "Grand Theft Auto 6",
+  "Fresh Spawns",
+  "GTA 6 gameplay",
+  "GTA 6 livestream",
+  "Lucia",
+  "funny moments",
+  "chat reacts",
+  "Grand Theft Auto VI"
+ ],
+ "hook": "Chat called this the weirdest radio play",
+ "source": {
+  "video_id": "W8kQBDyRd9k",
+  "channel": "Fresh Spawns",
+  "channel_url": "https://www.youtube.com/channel/UCwVJr6R-2Hbezs5Ur4zmcLw",
+  "handle": "@FreshSpawns",
+  "title": "Playing GTA 6 Until We Complete It... (48 Hours Straight - Full Playthrough Ep. 7)",
+  "start": 10591,
+  "end": 10629
+ },
+ "peak": {
+  "at": 10605,
+  "count": 11,
+  "score": 3.63,
+  "sample": [
+   "assume the position",
+   "Oh dear ",
+   "wierdest radio play ever",
+   "Assume the position ",
+   "ayloooooo",
+   "school boy lol",
+   "Lucia is listening to ts punching air ",
+   "brolet ussee"
+  ],
+  "reaction_ratio": 0.25,
+  "copypasta": 0.12,
+  "rank": 1.6,
+  "trend": null
+ },
+ "trend": null,
+ "lang": "en",
+ "campaign": null,
+ "allowed": true,
+ "work": "clips/work/W8kQBDyRd9k-10605"
+}

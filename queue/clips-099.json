@@ -1,0 +1,51 @@
+{
+ "slug": "clips-099",
+ "title": "Onext hears tactical units close in on GTA 6 and chat goes wild #GTA6",
+ "description": "The dispatch radio stacks up with tactical units, fire and plane updates, and chat only has eyes for the garage. They argue over a black car and a green one while the police net closes in.\n\n🎥 Clipped from Onext's stream: https://youtu.be/FcaAMC_3HZY?t=14521\nWatch them live: https://www.youtube.com/channel/UCXeOlm1KGLVCixdnmnZPy5w\n\nAll credit for the gameplay and commentary goes to the original creator. Grand Theft Auto VI © Rockstar Games.\n#GTA6 #GTAVI #shorts",
+ "tags": [
+  "GTA 6",
+  "GTA VI",
+  "Grand Theft Auto 6",
+  "Onext",
+  "GTA 6 gameplay",
+  "GTA 6 livestream",
+  "GTA 6 police",
+  "GTA 6 garage",
+  "live reaction",
+  "Grand Theft Auto VI"
+ ],
+ "hook": "Tactical units incoming and chat explodes",
+ "source": {
+  "video_id": "FcaAMC_3HZY",
+  "channel": "Onext",
+  "channel_url": "https://www.youtube.com/channel/UCXeOlm1KGLVCixdnmnZPy5w",
+  "handle": "@ONEXXT",
+  "title": "🔴 LIVE GTA 6 ! JOGANDO GTA VI 60 FPS PELA 4 DIA SEGUIDO  , O INICIO DA GAMEPLAY - 🔥 GTA 6 AO VIVO 🔥",
+  "start": 14521,
+  "end": 14559
+ },
+ "peak": {
+  "at": 14535,
+  "count": 10,
+  "score": 3.22,
+  "sample": [
+   "MDS q doideira da peste",
+   "garagem",
+   "na garagem",
+   "burro",
+   "esse one é bizarro",
+   "garagem",
+   "CARRO PRETO NA GARAGEM. ",
+   "É O VERDEEEEEEEEE"
+  ],
+  "reaction_ratio": 0.43,
+  "copypasta": 0.13,
+  "rank": 1.9,
+  "trend": null
+ },
+ "trend": null,
+ "lang": "en",
+ "campaign": null,
+ "allowed": true,
+ "work": "clips/work/FcaAMC_3HZY-14535"
+}
