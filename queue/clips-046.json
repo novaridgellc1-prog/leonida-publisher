@@ -1,0 +1,51 @@
+{
+ "slug": "clips-046",
+ "title": "Reforge Gaming gets stuck with the buzz cut in GTA 6 #GTA6",
+ "description": "After a stretch of hard labor, the character menu offers exactly one haircut. Chat used the moment to roast the roofing, the drywall and a tutorial that already felt an hour long.\n\n🎥 Clipped from Reforge Gaming's stream: https://youtu.be/sEXLS6jLjkk?t=3781\nWatch them live: https://www.youtube.com/channel/UC5YG8pqTT7nvtUMVOQm798A\n\nAll credit for the gameplay and commentary goes to the original creator. Grand Theft Auto VI © Rockstar Games.\n#GTA6 #GTAVI #shorts",
+ "tags": [
+  "GTA 6",
+  "GTA VI",
+  "Grand Theft Auto 6",
+  "Reforge Gaming",
+  "GTA 6 gameplay",
+  "GTA 6 launch",
+  "GTA 6 tutorial",
+  "character creation",
+  "livestream clip",
+  "gaming highlights"
+ ],
+ "hook": "Only one haircut after all that?",
+ "source": {
+  "video_id": "sEXLS6jLjkk",
+  "channel": "Reforge Gaming",
+  "channel_url": "https://www.youtube.com/channel/UC5YG8pqTT7nvtUMVOQm798A",
+  "handle": "@ReforgeGaming",
+  "title": "GTA 6 Gameplay LIVE: Testing 30fps and the Slow Start",
+  "start": 3781,
+  "end": 3819
+ },
+ "peak": {
+  "at": 3795,
+  "count": 6,
+  "score": 6.0,
+  "sample": [
+   "The crazy part is when you become a millionaire an have a mansion cool cars clothes etc ",
+   "dont forget the roof lol",
+   "I love the side activities reminds me of just chopping trees in WOW",
+   "Yeah, the building the house part of RDR2 was so awesome.",
+   "shingles arnt that sturdy, that details off ngl",
+   "if I could do roofing too I would throw sonar panels away",
+   "it's been an hour tutorial already?",
+   "On the drywall he should’ve used screws as well"
+  ],
+  "reaction_ratio": 0.25,
+  "copypasta": 0.12,
+  "rank": 2.64,
+  "trend": null
+ },
+ "trend": null,
+ "lang": "en",
+ "campaign": null,
+ "allowed": true,
+ "work": "clips/work/sEXLS6jLjkk-3795"
+}

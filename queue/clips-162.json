@@ -1,0 +1,52 @@
+{
+ "slug": "clips-162",
+ "title": "NICKMERCS gets lost on the GTA 6 map as chat yells conflicting directions #GTA6",
+ "description": "Nick is hunting a spot he can't find on the map while chat splits between \"down\", \"right\" and \"Key Lento\". He ends up just repeating \"bottom\" until it lands.\n\n🎥 Clipped from NICKMERCS's stream: https://youtu.be/yN3pPWKPNLg?t=22011\nWatch them live: https://www.youtube.com/channel/UCDvm7YoLE5r3ZZ6MWyD2vGQ\n\nAll credit for the gameplay and commentary goes to the original creator. Grand Theft Auto VI © Rockstar Games.\n#GTA6 #GTAVI #shorts",
+ "tags": [
+  "GTA 6",
+  "GTA VI",
+  "Grand Theft Auto 6",
+  "NICKMERCS",
+  "Nick Mercs",
+  "GTA 6 map",
+  "Key Lento",
+  "Reaper Island",
+  "livestream highlights",
+  "chat reacts",
+  "Rockstar"
+ ],
+ "hook": "Chat and Nick can't agree on directions",
+ "source": {
+  "video_id": "yN3pPWKPNLg",
+  "channel": "NICKMERCS",
+  "channel_url": "https://www.youtube.com/channel/UCDvm7YoLE5r3ZZ6MWyD2vGQ",
+  "handle": "@NICKMERCS",
+  "title": "GTA 6 FINALE… TODAY I BEAT MY FIRST EVER GTA! 🔥",
+  "start": 22011,
+  "end": 22049
+ },
+ "peak": {
+  "at": 22025,
+  "count": 10,
+  "score": 3.22,
+  "sample": [
+   "Trolling ",
+   "down",
+   "Jordo right",
+   "CALL HER",
+   "HER HOUSE ISN'T MARKED BUT IT'S IN KEY LENTO",
+   "Listen to Jordo",
+   "NICK",
+   "No down "
+  ],
+  "reaction_ratio": 0.63,
+  "copypasta": 0.05,
+  "rank": 2.69,
+  "trend": null
+ },
+ "trend": null,
+ "lang": "en",
+ "campaign": null,
+ "allowed": true,
+ "work": "clips/work/yN3pPWKPNLg-22025"
+}

@@ -1,0 +1,52 @@
+{
+ "slug": "clips-102",
+ "title": "WhistlinDiesel GTA 6: says his iPhone stream works when others don't #GTA6",
+ "description": "While other launch-week streams struggled, WhistlinDiesel claimed the working stream was this one, shot on a phone with no corporate budget. Chat answered with a wall of L's and 'security engaged'.\n\n🎥 Clipped from WhistlinDiesel 1000's stream: https://youtu.be/m6yG85l86SI?t=6836\nWatch them live: https://www.youtube.com/channel/UCxaW7zwRupQmHvRTVpi10PA\n\nAll credit for the gameplay and commentary goes to the original creator. Grand Theft Auto VI © Rockstar Games.\n#GTA6 #GTAVI #shorts",
+ "tags": [
+  "GTA 6",
+  "GTA VI",
+  "Grand Theft Auto 6",
+  "WhistlinDiesel 1000",
+  "WhistlinDiesel",
+  "GTA 6 livestream",
+  "Grand Theft Auto VI",
+  "livestream clips",
+  "stream fail",
+  "iPhone stream",
+  "gaming"
+ ],
+ "hook": "GTA 6 stream on an iPhone",
+ "source": {
+  "video_id": "m6yG85l86SI",
+  "channel": "WhistlinDiesel 1000",
+  "channel_url": "https://www.youtube.com/channel/UCxaW7zwRupQmHvRTVpi10PA",
+  "handle": "@whistlindiesel1000",
+  "title": "WhistlinDiesel's GTA 6 Livestream Disaster PT 1",
+  "start": 6836,
+  "end": 6874
+ },
+ "peak": {
+  "at": 6850,
+  "count": 22,
+  "score": 3.3,
+  "sample": [
+   "ll",
+   "l",
+   "security engaged",
+   "BRING CODY OUT",
+   "l",
+   "l",
+   "l",
+   "ITS ASS"
+  ],
+  "reaction_ratio": 0.68,
+  "copypasta": 0.13,
+  "rank": 2.67,
+  "trend": null
+ },
+ "trend": null,
+ "lang": "en",
+ "campaign": null,
+ "allowed": true,
+ "work": "clips/work/m6yG85l86SI-6850"
+}

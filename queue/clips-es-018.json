@@ -1,0 +1,51 @@
+{
+ "slug": "clips-es-018",
+ "title": "Polman GTA 6: se gastó 40 mil en tunear un carro de chatarra #GTA6",
+ "description": "El chat se llenó de apuestas (GTR, Chiron, R33, hasta un Ferrari spider) y polman admite que lo conocen bastante bien. Un carro rescatado de un vertedero que terminó en el garaje hecho una joya.\n\n🎥 Clip del directo de polman: https://youtu.be/7H25QB9wrDE?t=541\nMíralo en vivo: https://www.youtube.com/channel/UC8m3yvwQYIwAvYJRkc8rBSQ\n\nTodo el crédito del gameplay y los comentarios es del creador original. Grand Theft Auto VI © Rockstar Games.\n#GTA6 #GTAVI #shorts",
+ "tags": [
+  "GTA 6",
+  "GTA VI",
+  "GTA 6 en español",
+  "polman",
+  "polman GTA 6",
+  "tuning GTA 6",
+  "coches GTA 6",
+  "clips GTA 6",
+  "gameplay GTA 6",
+  "stream en español"
+ ],
+ "hook": "Gastó más de 40.000 en este carro",
+ "source": {
+  "video_id": "7H25QB9wrDE",
+  "channel": "polman",
+  "channel_url": "https://www.youtube.com/channel/UC8m3yvwQYIwAvYJRkc8rBSQ",
+  "handle": "@polman",
+  "title": "ME CONVIERTO EN EL MEJOR LADRÓN en GTA 6 🌴 #6",
+  "start": 541,
+  "end": 579
+ },
+ "peak": {
+  "at": 555,
+  "count": 20,
+  "score": 7.25,
+  "sample": [
+   "gtr",
+   "el japonés",
+   "chiron",
+   "un lambo",
+   "tenes que conseguir el ferrari que esta en un camion",
+   "ferrari spider",
+   "R33",
+   "la durango"
+  ],
+  "reaction_ratio": 0.15,
+  "copypasta": 0.05,
+  "rank": 2.76,
+  "trend": null
+ },
+ "trend": null,
+ "lang": "es",
+ "campaign": null,
+ "allowed": true,
+ "work": "clips/work/7H25QB9wrDE-555"
+}

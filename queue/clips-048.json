@@ -1,0 +1,52 @@
+{
+ "slug": "clips-048",
+ "title": "Kai Cenat's chat only wants one thing on this GTA 6 rooftop #GTA6",
+ "description": "Kai asks chat if they believe, and chat answers with one word: bike. Chat is begging for a ramp jump while he's up on the rooftops, taking in the city.\n\n🎥 Clipped from Kai Cenat Live's stream: https://youtu.be/LHoHInbPkk0?t=18531\nWatch them live: https://www.youtube.com/channel/UCvCfpQXRXdJdL07pzTIA6Cw\n\nAll credit for the gameplay and commentary goes to the original creator. Grand Theft Auto VI © Rockstar Games.\n#GTA6 #GTAVI #shorts",
+ "tags": [
+  "GTA 6",
+  "GTA VI",
+  "Grand Theft Auto 6",
+  "Kai Cenat Live",
+  "Kai Cenat",
+  "Kai Cenat live",
+  "GTA 6 gameplay",
+  "GTA 6 first time",
+  "livestream clip",
+  "stream highlights",
+  "gaming moments"
+ ],
+ "hook": "Chat spams BIKE on a rooftop",
+ "source": {
+  "video_id": "LHoHInbPkk0",
+  "channel": "Kai Cenat Live",
+  "channel_url": "https://www.youtube.com/channel/UCvCfpQXRXdJdL07pzTIA6Cw",
+  "handle": "@KaiCenatLive",
+  "title": "🌴PLAYING GTA 6 FOR THE FIRST TIME🌴 (DAY 3)",
+  "start": 18531,
+  "end": 18569
+ },
+ "peak": {
+  "at": 18545,
+  "count": 15,
+  "score": 5.24,
+  "sample": [
+   "BIKE",
+   "yesssssss",
+   "Take bike ",
+   "Wsp",
+   "BIKE",
+   "jump the bicycle :bicycle:",
+   "BIKE",
+   "Use the bike jump the ramp "
+  ],
+  "reaction_ratio": 0.36,
+  "copypasta": 0.07,
+  "rank": 2.97,
+  "trend": null
+ },
+ "trend": null,
+ "lang": "en",
+ "campaign": null,
+ "allowed": true,
+ "work": "clips/work/LHoHInbPkk0-18545"
+}

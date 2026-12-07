@@ -1,0 +1,51 @@
+{
+ "slug": "clips-100",
+ "title": "WhistlinDiesel's GTA 6 stream goes sideways when the van dies #GTA6",
+ "description": "A taser mention, a dead van and a camera that can't cover it all hit at once, and chat floods with Ls and Ws. Launch-week livestream chaos at its most unscripted.\n\n🎥 Clipped from WhistlinDiesel 1000's stream: https://youtu.be/m6yG85l86SI?t=1291\nWatch them live: https://www.youtube.com/channel/UCxaW7zwRupQmHvRTVpi10PA\n\nAll credit for the gameplay and commentary goes to the original creator. Grand Theft Auto VI © Rockstar Games.\n#GTA6 #GTAVI #shorts",
+ "tags": [
+  "GTA 6",
+  "GTA VI",
+  "Grand Theft Auto 6",
+  "WhistlinDiesel 1000",
+  "WhistlinDiesel",
+  "livestream",
+  "stream highlights",
+  "chat reacts",
+  "launch week",
+  "gaming clips"
+ ],
+ "hook": "The van already broke?",
+ "source": {
+  "video_id": "m6yG85l86SI",
+  "channel": "WhistlinDiesel 1000",
+  "channel_url": "https://www.youtube.com/channel/UCxaW7zwRupQmHvRTVpi10PA",
+  "handle": "@whistlindiesel1000",
+  "title": "WhistlinDiesel's GTA 6 Livestream Disaster PT 1",
+  "start": 1291,
+  "end": 1329
+ },
+ "peak": {
+  "at": 1305,
+  "count": 31,
+  "score": 4.22,
+  "sample": [
+   "Cboys",
+   "Can I give $50 in Zimbabwe dollars?",
+   "l",
+   "l",
+   "W",
+   "l",
+   "ll",
+   "W"
+  ],
+  "reaction_ratio": 0.51,
+  "copypasta": 0.2,
+  "rank": 2.57,
+  "trend": null
+ },
+ "trend": null,
+ "lang": "en",
+ "campaign": null,
+ "allowed": true,
+ "work": "clips/work/m6yG85l86SI-1305"
+}
