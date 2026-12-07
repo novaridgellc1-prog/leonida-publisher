@@ -1,0 +1,51 @@
+{
+ "slug": "clips-027",
+ "title": "TheBurntPeanut GTA 6: asks about the graphics and chat erupts #GTA6",
+ "description": "A quiet mission handoff turns into a graphics debate the second TheBurntPeanut wonders what's under the hood. Chat answers with a wall of numbers, Bobcat spam and one firm opinion that it doesn't look like 5.\n\n🎥 Clipped from TheBurntPeanut's stream: https://youtu.be/0C_LS2lUWdg?t=5086\nWatch them live: https://www.youtube.com/channel/UCMNEVbszv8ZyvSXoTn3yhpQ\n\nAll credit for the gameplay and commentary goes to the original creator. Grand Theft Auto VI © Rockstar Games.\n#GTA6 #GTAVI #shorts",
+ "tags": [
+  "GTA 6",
+  "GTA VI",
+  "Grand Theft Auto 6",
+  "TheBurntPeanut",
+  "Grand Theft Auto VI",
+  "GTA 6 graphics",
+  "DLSS",
+  "livestream clip",
+  "chat reacts",
+  "Rockstar"
+ ],
+ "hook": "Is GTA 6 using DLSS?",
+ "source": {
+  "video_id": "0C_LS2lUWdg",
+  "channel": "TheBurntPeanut",
+  "channel_url": "https://www.youtube.com/channel/UCMNEVbszv8ZyvSXoTn3yhpQ",
+  "handle": "@TheBurntPeanut",
+  "title": "🔴LIVE | GTA 6 | BUNGULATION EDITION | IM IN NEW ZEALAND | #BUNGULATE",
+  "start": 5086,
+  "end": 5124
+ },
+ "peak": {
+  "at": 5100,
+  "count": 41,
+  "score": 3.09,
+  "sample": [
+   "P is illegal",
+   "0077",
+   "BOBCAT",
+   "wow",
+   "go to the gun store next",
+   "6767",
+   "you cant tell me graphic is different than 5",
+   "0700770"
+  ],
+  "reaction_ratio": 0.54,
+  "copypasta": 0.02,
+  "rank": 2.39,
+  "trend": null
+ },
+ "trend": null,
+ "lang": "en",
+ "campaign": null,
+ "allowed": true,
+ "work": "clips/work/0C_LS2lUWdg-5100"
+}

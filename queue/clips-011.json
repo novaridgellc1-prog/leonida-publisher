@@ -1,0 +1,51 @@
+{
+ "slug": "clips-011",
+ "title": "TGG's teasing line mid-drive sets GTA 6 chat off #GTA6",
+ "description": "A throwaway 'okay, buddy' while cruising in GTA 6 and chat splits instantly. Half are sure someone has an ulterior motive, and the other half just want to know if he's on PS5 base or Pro.\n\n🎥 Clipped from TGG's stream: https://youtu.be/45FqURpMNCs?t=6536\nWatch them live: https://www.youtube.com/channel/UC72PuhDwKtZ5MikpGNhPAtA\n\nAll credit for the gameplay and commentary goes to the original creator. Grand Theft Auto VI © Rockstar Games.\n#GTA6 #GTAVI #shorts",
+ "tags": [
+  "GTA 6",
+  "GTA VI",
+  "Grand Theft Auto 6",
+  "TGG",
+  "TGG GTA 6",
+  "GTA 6 gameplay",
+  "GTA 6 first time",
+  "livestream clips",
+  "chat reacts",
+  "Rockstar"
+ ],
+ "hook": "Chat smells an ulterior motive",
+ "source": {
+  "video_id": "45FqURpMNCs",
+  "channel": "TGG",
+  "channel_url": "https://www.youtube.com/channel/UC72PuhDwKtZ5MikpGNhPAtA",
+  "handle": "@TGG_",
+  "title": "GTA 6 - CHAPTER 2! Playing GTA 6 for the First Time",
+  "start": 6536,
+  "end": 6574
+ },
+ "peak": {
+  "at": 6550,
+  "count": 10,
+  "score": 3.63,
+  "sample": [
+   "ARE YOU PLAYING ON A PS5 BASE OR PRO?????? ",
+   "W",
+   "she's a demin",
+   "DEF ULTERIOR MOTIVE",
+   "motive",
+   "CHEATER GF",
+   "w",
+   "his voice sounds stupid asf"
+  ],
+  "reaction_ratio": 0.45,
+  "copypasta": 0.05,
+  "rank": 2.41,
+  "trend": null
+ },
+ "trend": null,
+ "lang": "en",
+ "campaign": null,
+ "allowed": true,
+ "work": "clips/work/45FqURpMNCs-6550"
+}

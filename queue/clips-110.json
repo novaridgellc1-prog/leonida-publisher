@@ -1,0 +1,51 @@
+{
+ "slug": "clips-110",
+ "title": "SteveTheGamer55's chat replies with local times from around the world #GTA6",
+ "description": "One mention of 2:37 mid-mission and chat turns it into a time-zone roll call, with viewers checking in from Jamaica to Washington State. Launch week pulls in a worldwide late-night crowd.\n\n🎥 Clipped from SteveTheGamer55's stream: https://youtu.be/lMuk7RruXTM?t=14106\nWatch them live: https://www.youtube.com/channel/UCbItyvYa6cqvqtwlU2E9-wA\n\nAll credit for the gameplay and commentary goes to the original creator. Grand Theft Auto VI © Rockstar Games.\n#GTA6 #GTAVI #shorts",
+ "tags": [
+  "GTA 6",
+  "GTA VI",
+  "Grand Theft Auto 6",
+  "SteveTheGamer55",
+  "GTA 6 livestream",
+  "GTA 6 gameplay",
+  "twitch chat",
+  "livestream clips",
+  "gaming clips",
+  "PS5 Pro"
+ ],
+ "hook": "Chat answers with their local time",
+ "source": {
+  "video_id": "lMuk7RruXTM",
+  "channel": "SteveTheGamer55",
+  "channel_url": "https://www.youtube.com/channel/UCbItyvYa6cqvqtwlU2E9-wA",
+  "handle": "@Stevethegamer55",
+  "title": "🔴 GTA VI LIVE – The Story Continues! | Part 7 | PS5 Pro 60 FPS Frame Gen",
+  "start": 14106,
+  "end": 14144
+ },
+ "peak": {
+  "at": 14120,
+  "count": 6,
+  "score": 6.0,
+  "sample": [
+   "9am",
+   "it's 2:37 am in jamaica",
+   "2:37",
+   "nice @KingZackGaming. ",
+   "1237am",
+   "Lol",
+   "i am a big fan",
+   "11:45 pm WA state"
+  ],
+  "reaction_ratio": 0.22,
+  "copypasta": 0.11,
+  "rank": 2.51,
+  "trend": null
+ },
+ "trend": null,
+ "lang": "en",
+ "campaign": null,
+ "allowed": true,
+ "work": "clips/work/lMuk7RruXTM-14120"
+}
