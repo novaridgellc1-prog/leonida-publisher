@@ -1,0 +1,58 @@
+{
+ "slug": "clips-052",
+ "title": "Dylan Page GTA 6: resets the stream and chat checks in worldwide #GTA6",
+ "description": "#DylanPage\nDylan asks everyone to refresh so the stream gets saved, counts down, and chat answers with where they're watching from, plus a wall of W's. Australia, South Africa and a Free State town all showed up within seconds.\n\n🎥 Clipped from Dylan Page's stream: https://youtu.be/tvT6ZVHOtWs?t=29106\nWatch them live: https://www.youtube.com/channel/UCzPpbeK8ANcNKg5aoMB0miw\n\nAll credit for the gameplay and commentary goes to the original creator. Grand Theft Auto VI © Rockstar Games.\n#GTA6 #GTAVI #shorts",
+ "tags": [
+  "GTA 6",
+  "GTA VI",
+  "Grand Theft Auto 6",
+  "Dylan Page",
+  "Dylan Page stream",
+  "GTA 6 livestream",
+  "GTA 6 launch week",
+  "stream chat",
+  "gaming clips"
+ ],
+ "hook": "Dylan's chat flooded in from everywhere",
+ "source": {
+  "video_id": "tvT6ZVHOtWs",
+  "channel": "Dylan Page",
+  "channel_url": "https://www.youtube.com/channel/UCzPpbeK8ANcNKg5aoMB0miw",
+  "handle": "@dylan.page.",
+  "title": "FIRST TO BEAT GTA 6 (By Cheating) | DAY 3",
+  "start": 29106,
+  "end": 29135
+ },
+ "peak": {
+  "at": 29120,
+  "count": 6,
+  "score": 6.0,
+  "sample": [
+   "I am",
+   "Australia  ",
+   "I am from South Africa  ",
+   "W",
+   "W",
+   "W",
+   "W",
+   "Bethlehem Free State "
+  ],
+  "reaction_ratio": 0.44,
+  "copypasta": 0.11,
+  "rank": 3.68,
+  "trend": null
+ },
+ "trend": null,
+ "lang": "en",
+ "campaign": {
+  "name": "Dylan Page GTA VI Marathon",
+  "channel_id": "UCzPpbeK8ANcNKg5aoMB0miw",
+  "url": "https://contentrewards.com/c/campaigns/39753a1a-f1f3-491b-a8f6-0cfee0af0c97",
+  "caption": "",
+  "hashtags": [
+   "#DylanPage"
+  ]
+ },
+ "allowed": true,
+ "work": "clips/work/tvT6ZVHOtWs-29120"
+}

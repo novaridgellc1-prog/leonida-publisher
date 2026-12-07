@@ -1,0 +1,51 @@
+{
+ "slug": "clips-037",
+ "title": "Fresh Spawns asks chat to rate GTA 6 and the scores split #GTA6",
+ "description": "Ask chat for a verdict and you get everything from a 3 to a 10/10, with a cluster of 6s in the middle. Even the viewers stuck waiting for a PC release weighed in.\n\n🎥 Clipped from Fresh Spawns's stream: https://youtu.be/mk3d5qGp1wg?t=3131\nWatch them live: https://www.youtube.com/channel/UCwVJr6R-2Hbezs5Ur4zmcLw\n\nAll credit for the gameplay and commentary goes to the original creator. Grand Theft Auto VI © Rockstar Games.\n#GTA6 #GTAVI #shorts",
+ "tags": [
+  "GTA 6",
+  "GTA VI",
+  "Grand Theft Auto 6",
+  "Fresh Spawns",
+  "Grand Theft Auto VI",
+  "GTA 6 reaction",
+  "GTA 6 rating",
+  "Twitch chat",
+  "livestream clips",
+  "GTA 6 gameplay"
+ ],
+ "hook": "Chat rates GTA 6 from 3 to 10",
+ "source": {
+  "video_id": "mk3d5qGp1wg",
+  "channel": "Fresh Spawns",
+  "channel_url": "https://www.youtube.com/channel/UCwVJr6R-2Hbezs5Ur4zmcLw",
+  "handle": "@FreshSpawns",
+  "title": "Playing GTA 6 Until We Complete It... (40 Hours Straight - Full Playthrough)",
+  "start": 3131,
+  "end": 3169
+ },
+ "peak": {
+  "at": 3145,
+  "count": 11,
+  "score": 4.03,
+  "sample": [
+   "7",
+   "6",
+   "3",
+   "Looks kinda okay? 6?",
+   " 10/10",
+   "Wish it came out on pc to ",
+   "10 because you guys playing it",
+   "6.7"
+  ],
+  "reaction_ratio": 0.72,
+  "copypasta": 0.04,
+  "rank": 3.75,
+  "trend": null
+ },
+ "trend": null,
+ "lang": "en",
+ "campaign": null,
+ "allowed": true,
+ "work": "clips/work/mk3d5qGp1wg-3145"
+}

@@ -1,0 +1,51 @@
+{
+ "slug": "clips-172",
+ "title": "Typical Gamer GTA 6: finds a pirate token and a Bugatti garage #GTA6",
+ "description": "Typical Gamer holds up the pirate token as his message to the world, then points chat at a garage with a Bugatti inside. Chat answers with a wall of W's and \"I was here!!!!\".\n\n🎥 Clipped from Typical Gamer's stream: https://youtu.be/nNfHuQkyins?t=5346\nWatch them live: https://www.youtube.com/channel/UC2wKfjlioOCLP4xQMOWNcgg\n\nAll credit for the gameplay and commentary goes to the original creator. Grand Theft Auto VI © Rockstar Games.\n#GTA6 #GTAVI #shorts",
+ "tags": [
+  "GTA 6",
+  "GTA VI",
+  "Grand Theft Auto 6",
+  "Typical Gamer",
+  "TypicalGamer",
+  "GTA 6 easter eggs",
+  "GTA 6 free roam",
+  "GTA 6 Bugatti",
+  "GTA 6 PS5 Pro",
+  "live stream moments"
+ ],
+ "hook": "He found the pirate token",
+ "source": {
+  "video_id": "nNfHuQkyins",
+  "channel": "Typical Gamer",
+  "channel_url": "https://www.youtube.com/channel/UC2wKfjlioOCLP4xQMOWNcgg",
+  "handle": "@TypicalGamer",
+  "title": "🔴 LIVE! - GTA 6 FREE ROAM and EASTER EGGS! (PS5 PRO)",
+  "start": 5346,
+  "end": 5384
+ },
+ "peak": {
+  "at": 5360,
+  "count": 51,
+  "score": 6.35,
+  "sample": [
+   "DAGGERRRR",
+   "YESSSSS",
+   "U don’t got to spin",
+   "I was here!!!!",
+   "yesssss",
+   "YESSSSS",
+   "LETS GOOOOOOOOOOO",
+   "Ws"
+  ],
+  "reaction_ratio": 0.46,
+  "copypasta": 0.13,
+  "rank": 3.92,
+  "trend": null
+ },
+ "trend": null,
+ "lang": "en",
+ "campaign": null,
+ "allowed": true,
+ "work": "clips/work/nNfHuQkyins-5360"
+}
