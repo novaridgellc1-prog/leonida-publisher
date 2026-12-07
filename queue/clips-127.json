@@ -1,0 +1,51 @@
+{
+ "slug": "clips-127",
+ "title": "Typical Gamer GTA 6: asks chat to rate this car and gets 4 to billion #GTA6",
+ "description": "Ask chat to score a Ferrari-looking ride and the answers run from a harsh 4 to 100/10 and a billion. All the while the streamer is mid-mission, trying not to mess it up.\n\n🎥 Clipped from Typical Gamer's stream: https://youtu.be/8PM0veeBXEM?t=29011\nWatch them live: https://www.youtube.com/channel/UC2wKfjlioOCLP4xQMOWNcgg\n\nAll credit for the gameplay and commentary goes to the original creator. Grand Theft Auto VI © Rockstar Games.\n#GTA6 #GTAVI #shorts",
+ "tags": [
+  "GTA 6",
+  "GTA VI",
+  "Grand Theft Auto 6",
+  "Typical Gamer",
+  "TypicalGamer",
+  "GTA 6 livestream",
+  "GTA 6 cars",
+  "PS5 Pro",
+  "stream clips",
+  "funny chat"
+ ],
+ "hook": "Chat can't agree on this car",
+ "source": {
+  "video_id": "8PM0veeBXEM",
+  "channel": "Typical Gamer",
+  "channel_url": "https://www.youtube.com/channel/UC2wKfjlioOCLP4xQMOWNcgg",
+  "handle": "@TypicalGamer",
+  "title": "🔴 LIVE! - PLAYING GTA 6 RIGHT NOW! (PS5 PRO)",
+  "start": 29011,
+  "end": 29049
+ },
+ "peak": {
+  "at": 29025,
+  "count": 10,
+  "score": 3.22,
+  "sample": [
+   "10",
+   "7",
+   "11",
+   "4",
+   "100/10",
+   "1000000000",
+   "10",
+   "7"
+  ],
+  "reaction_ratio": 0.79,
+  "copypasta": 0.05,
+  "rank": 3.18,
+  "trend": null
+ },
+ "trend": null,
+ "lang": "en",
+ "campaign": null,
+ "allowed": true,
+ "work": "clips/work/8PM0veeBXEM-29025"
+}

@@ -1,0 +1,51 @@
+{
+ "slug": "clips-051",
+ "title": "angryginge13's GTA 6 launch stream chat goes wild #GTA6",
+ "description": "angryginge13 tells someone they're dead, asks who's next, and chat floods in with the same 200 quid line plus a bet on a new account. The streamer's \"that was cold\" lands right as the spam peaks.\n\n🎥 Clipped from angryginge13's stream: https://youtu.be/_jA2ah7OIxI?t=28546\nWatch them live: https://www.youtube.com/channel/UCQIdhgHHjGbkrThGV64bVzw\n\nAll credit for the gameplay and commentary goes to the original creator. Grand Theft Auto VI © Rockstar Games.\n#GTA6 #GTAVI #shorts",
+ "tags": [
+  "GTA 6",
+  "GTA VI",
+  "Grand Theft Auto 6",
+  "angryginge13",
+  "Rockstar",
+  "livestream",
+  "first playthrough",
+  "stream highlights",
+  "chat reaction",
+  "gaming clips"
+ ],
+ "hook": "Chat will not stop saying 200 quid",
+ "source": {
+  "video_id": "_jA2ah7OIxI",
+  "channel": "angryginge13",
+  "channel_url": "https://www.youtube.com/channel/UCQIdhgHHjGbkrThGV64bVzw",
+  "handle": "@angryginge13",
+  "title": "PLAYING GTA 6 FOR THE FIRST TIME",
+  "start": 28546,
+  "end": 28584
+ },
+ "peak": {
+  "at": 28560,
+  "count": 7,
+  "score": 7.0,
+  "sample": [
+   "He will make another account in a minute ",
+   "its 200 quid",
+   "OMGGGGG",
+   "STOP CURRY GUYSSSSS",
+   "MATE",
+   "its 200 quid",
+   "OMGGGGG",
+   "its 200 quid"
+  ],
+  "reaction_ratio": 0.5,
+  "copypasta": 0.38,
+  "rank": 3.25,
+  "trend": null
+ },
+ "trend": null,
+ "lang": "en",
+ "campaign": null,
+ "allowed": true,
+ "work": "clips/work/_jA2ah7OIxI-28560"
+}
