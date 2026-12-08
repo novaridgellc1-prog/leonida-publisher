@@ -1,7 +1,7 @@
 name: publish
 on:
   schedule:
-    - cron: "15 5,9,13,17 * * *"   # 08:15, 12:15, 16:15, 20:15 EAT
+    - cron: "15 5,9,13,17 * * *"   # 08:15, 12:15, 16:15, 20:15 EAT (GitHub may start these a few minutes late)
   workflow_dispatch:
     inputs:
       dry_run:
