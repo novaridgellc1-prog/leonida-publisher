@@ -76,3 +76,9 @@
 2026-12-11 clips-123 https://youtu.be/AZr49D0bmSc clips 2026-12-11T21:55:05+00:00
 2026-12-11 clips-es-019 https://youtu.be/CgEmYOg_g2g clips-es 2026-12-11T21:55:13+00:00
 2026-12-11 clips-es-038 https://youtu.be/lBpohwnOHgs clips-es 2026-12-11T21:55:21+00:00
+2026-12-12 clips-pt-019 https://youtu.be/fuuW2AIlIoQ clips-pt 2026-12-12T20:42:02+00:00
+2026-12-12 clips-pt-047 https://youtu.be/Pykdl5YTnLo clips-pt 2026-12-12T20:42:08+00:00
+2026-12-12 clips-174 https://youtu.be/GYox1w48JSM clips 2026-12-12T20:42:13+00:00
+2026-12-12 clips-081 https://youtu.be/kME1v4SPOR4 clips 2026-12-12T20:42:18+00:00
+2026-12-12 clips-es-020 https://youtu.be/_26mrWbeKBE clips-es 2026-12-12T20:42:22+00:00
+2026-12-12 clips-es-005 https://youtu.be/kzBrHKTBnlI clips-es 2026-12-12T20:42:29+00:00
