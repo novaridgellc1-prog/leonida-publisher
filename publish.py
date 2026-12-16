@@ -23,6 +23,7 @@ from zoneinfo import ZoneInfo
 ROOT = Path(__file__).parent
 PER_DAY = 6    # 1,600 quota units per upload of 10,000/day per Cloud project
 PER_RUN = 2    # four runs a day spread the 6 out instead of one burst
+SLOTS_UTC = ((5, 15), (9, 15), (13, 15), (17, 15))   # keep in step with the cron in publish.yml
 RELEASE = "queue"
 STATE = ROOT / "state" / "published.txt"   # "<pacific-date> <slug> <url> <channel> <utc-iso>"
 
@@ -45,17 +46,36 @@ def order(eps) -> list:
     return sorted(eps, key=key, reverse=True)
 
 
+def slots_passed(now: dt.datetime) -> int:
+    """Scheduled slots already due in the current Pacific day (at least 1, so a manual run can post)."""
+    start = now.astimezone(ZoneInfo("America/Los_Angeles")).replace(hour=0, minute=0, second=0, microsecond=0)
+    start = start.astimezone(dt.timezone.utc)
+    due = 0
+    for day in (start.date(), start.date() + dt.timedelta(days=1)):
+        for h, m in SLOTS_UTC:
+            t = dt.datetime(day.year, day.month, day.day, h, m, tzinfo=dt.timezone.utc)
+            due += start <= t <= now
+    return max(1, due)
+
+
+def allowed_now(already: int, now: dt.datetime) -> int:
+    """GitHub drops and delays scheduled runs, so a run catches up on every slot that has passed."""
+    return max(0, min(PER_DAY, PER_RUN * slots_passed(now)) - already)
+
+
 def plan() -> list:
     rows = published()
     done = {r[1] for r in rows}
     today = pacific_today()
-    left = {ch: PER_DAY - sum(1 for r in rows if r[0] == today and r[3] == ch) for ch in ("clips", "clips-es", "clips-pt")}
+    now = dt.datetime.now(dt.timezone.utc)
+    left = {ch: allowed_now(sum(1 for r in rows if r[0] == today and r[3] == ch), now)
+            for ch in ("clips", "clips-es", "clips-pt")}
     run = dict.fromkeys(left, 0)
     eps = [json.loads(p.read_text()) for p in sorted((ROOT / "queue").glob("*.json"))]
     picked = []
     for ep in order(e for e in eps if e["slug"] not in done):
         ch = channel_of(ep["slug"])
-        if run[ch] < min(PER_RUN, left[ch]):
+        if run[ch] < left[ch]:
             picked.append(ep)
             run[ch] += 1
     return picked
