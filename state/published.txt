@@ -115,3 +115,7 @@
 2026-12-17 clips-es-047 https://youtu.be/3GUFIUH5wVc clips-es 2026-12-17T11:14:15+00:00
 2026-12-17 clips-030 https://youtu.be/92ak9zxaSlw clips 2026-12-17T11:14:26+00:00
 2026-12-17 clips-009 https://youtu.be/y8RdZcNgkd4 clips 2026-12-17T11:14:33+00:00
+2026-12-17 clips-pt-101 https://youtu.be/P64ehZNZEMU clips-pt 2026-12-17T15:15:35+00:00
+2026-12-17 clips-pt-081 https://youtu.be/IKrDY9Nki5A clips-pt 2026-12-17T15:15:39+00:00
+2026-12-17 clips-161 https://youtu.be/wllKpy-nFho clips 2026-12-17T15:15:43+00:00
+2026-12-17 clips-153 https://youtu.be/tDEt12B2cdI clips 2026-12-17T15:15:48+00:00
